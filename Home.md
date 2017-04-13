@@ -1,5 +1,7 @@
 Welcome to the CekirdeklerCPP wiki!
 
-EVerything is on https://github.com/tugrul512bit/Cekirdekler/wiki/
+This project is used by Cekirdekler repository. Generates KutuphaneCL.dll to be used by Cekirdekler.dll.
 
-anyway, build the project fro release 64-bit.
+Everything is on https://github.com/tugrul512bit/Cekirdekler/wiki/
+
+anyway, build the project for "release 64-bit".
